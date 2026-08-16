@@ -1,0 +1,44 @@
+# Vivado generated state
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+xsim.dir/
+*.jou
+*.log
+*.pb
+*.wdb
+*.dcp
+*.bit
+*.ltx
+*.str
+*.xpr
+
+# Firmware and SDK build output
+obj/
+*.elf
+*.bin
+*.mif
+*.coe
+*.vlog
+*.o
+*.a
+*.s
+
+# Local archives and editor files
+*.zip
+*.7z
+*.rar
+*.tmp
+*.bak
+*~
+.vscode/
+.idea/
+
+# Generated validation output
+build/
+reports/generated/
+

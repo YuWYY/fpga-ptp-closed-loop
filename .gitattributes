@@ -1,0 +1,16 @@
+# Preserve the imported source snapshot byte-for-byte.
+*.v -text
+*.c -text
+*.h -text
+Makefile -text
+*.xdc -text
+*.xci -text
+
+# Keep newly authored repository metadata deterministic.
+*.md text eol=lf
+*.tcl text eol=lf
+*.ps1 text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.sha256 text eol=lf
+
