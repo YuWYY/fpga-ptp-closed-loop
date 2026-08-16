@@ -16,6 +16,7 @@ xsim.dir/
 *.ltx
 *.str
 *.xpr
+dfx_runtime.txt
 
 # Firmware and SDK build output
 obj/
@@ -41,4 +42,3 @@ obj/
 # Generated validation output
 build/
 reports/generated/
-
